@@ -3,16 +3,16 @@ pipeline{
 
     stages {
       stage('Build Images'){
-          setps{
-              sh 'docker compose build'
-            }
+        setps{
+            sh 'docker compose build'
         }
-
-        stage('Deploy'){
-            steps{
-                sh 'docker compose up'
-              }
-          }
-        
       }
-  }
+
+      stage('Deploy'){
+        steps{
+            sh 'docker compose up'
+        }
+      }
+        
+    }
+}
